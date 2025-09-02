@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cute & Smart Page</title>
+  <style>
+    :root {
+      --bg1: #fdf2f8;
+      --bg2: #e0f2fe;
+      --card: #ffffff;
+      --accent: #ec4899;
+      --text: #374151;
+      --radius: 18px;
+      --shadow: 0 8px 24px rgba(0,0,0,0.08);
+      font-family: "Poppins", system-ui, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--bg1), var(--bg2));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      color: var(--text);
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      max-width: 380px;
+      width: 100%;
+      padding: 2rem;
+      text-align: center;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), #f59e0b);
+      margin: 0 auto 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      color: white;
+      box-shadow: var(--shadow);
+    }
+
+    h1 {
+      margin: 0.5rem 0;
+      font-size: 1.6rem;
+    }
+
+    p {
+      margin: 0.5rem 0 1.2rem;
+      font-size: 0.95rem;
+      color: #6b7280;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.7rem 1.2rem;
+      border-radius: 9999px;
+      background: var(--accent);
+      color: white;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.3s ease, transform 0.2s ease;
+      box-shadow: var(--shadow);
+    }
+
+    .btn:hover {
+      background: #db2777;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 1.5rem;
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">🐻</div>
+    <h1>Hello, Friend!</h1>
+    <p>Welcome to this cute & smart HTML + CSS card. It’s simple, pretty, and responsive 💖</p>
+    <a href="#" class="btn">Click Me</a>
+    <footer>Made with 🌸 + 💡</footer>
+  </div>
+</body>
+</html>
